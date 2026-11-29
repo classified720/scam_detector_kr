@@ -90,3 +90,18 @@ L = [mpesa1, mpesa3, msg_c1, msg_c2, msg_inv1, msg_inv2, phish1, phish2, rev1].
 - The system only knows the patterns that were written down. A scam with a new pattern is not flagged until someone adds a rule.
 - There is no confidence score. A message either matches a rule or it does not.
 - The sample messages are short and made up, so real messages would need more rules and more testing.
+
+## AI use declaration
+
+**Tools:** Claude (Anthropic) and Gemini (Google).
+
+AI assistance with development, learning, testing, and integration of the group's Prolog knowledge base:
+
+- Suggesting how to divide the work, arrange the video order, and organize the repository.
+- Drafting the merged `group.pl` file and combined statements document, which the group checked, ran, and corrected.
+- Explaining Prolog fundamentals, including variables, facts, rules, `:-`, the comma as AND, and the logic symbols ∀ and ∧, and reviewing section compatibility. This review identified a `red_flag/1` versus `red_flag/2` mismatch, clashing message names, and spelling/typing errors.
+- Explaining why the merged Prolog file needed a `discontiguous` directive.
+- Using Claude as a learning tool for the KRR problem: asking it to explain predicate calculus and how facts, rules, and deduction relate to the scam-detection problem, which helped clarify Prolog syntax and concepts, including `:-`, `,`, and `\+`.
+- Reviewing the five plain-English facts, three rules, and First-Order Logic mappings (∀ and ∧) for fake investment schemes to check consistency with the group format.
+- Checking and troubleshooting the Prolog rules in `ray_investment_scams.pl` (`red_flag/2`, `likely_scam/1`, and `explain_scam/2`) after the code was run and tested in SWI-Prolog.
+- Reviewing test and demo queries, including positive scam cases, negative/clean messages, and merged knowledge-base checks, to verify compatibility with the combined group file.
