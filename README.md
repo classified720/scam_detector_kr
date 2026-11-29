@@ -93,15 +93,15 @@ L = [mpesa1, mpesa3, msg_c1, msg_c2, msg_inv1, msg_inv2, phish1, phish2, rev1].
 
 ## AI use declaration
 
-**Tools:** Claude (Anthropic) and Gemini (Google).
+**Tools:** ChatGPT (OpenAI), Claude (Anthropic), and Gemini (Google).
 
-AI assistance with development, learning, testing, and integration of the group's Prolog knowledge base:
+AI assistance with learning, development, testing, and integration of the group's Prolog knowledge base:
 
-- Suggesting how to divide the work, arrange the video order, and organize the repository.
-- Drafting the merged `group.pl` file and combined statements document, which the group checked, ran, and corrected.
-- Explaining Prolog fundamentals, including variables, facts, rules, `:-`, the comma as AND, and the logic symbols ∀ and ∧, and reviewing section compatibility. This review identified a `red_flag/1` versus `red_flag/2` mismatch, clashing message names, and spelling/typing errors.
-- Explaining why the merged Prolog file needed a `discontiguous` directive.
-- Using Claude as a learning tool for the KRR problem: asking it to explain predicate calculus and how facts, rules, and deduction relate to the scam-detection problem, which helped clarify Prolog syntax and concepts, including `:-`, `,`, and `\+`.
-- Reviewing the five plain-English facts, three rules, and First-Order Logic mappings (∀ and ∧) for fake investment schemes to check consistency with the group format.
-- Checking and troubleshooting the Prolog rules in `ray_investment_scams.pl` (`red_flag/2`, `likely_scam/1`, and `explain_scam/2`) after the code was run and tested in SWI-Prolog.
-- Reviewing test and demo queries, including positive scam cases, negative/clean messages, and merged knowledge-base checks, to verify compatibility with the combined group file.
+- Drafting and refining facts and rules in plain English to describe warning signs associated with scam messages, including fake M-Pesa reversal messages and fake investment schemes.
+- Translating facts and rules into Prolog, including use of the required `red_flag/2` predicate pattern to maintain consistency with the group's format.
+- Drafting the merged `group.pl` file and combined statements document, which the group checked, ran, and corrected, and suggesting how to divide the work, arrange the video order, and organize the repository.
+- Explaining predicate calculus, Prolog fundamentals (variables, facts, rules, `:-`, the comma as AND, and `\+`), and the logic symbols ∀ and ∧, including how facts, rules, and deduction connect to the scam-detection problem.
+- Explaining the purpose of `red_flag(M, Reason)` and how the system identifies and provides reasons why a message may be suspicious.
+- Explaining why the merged Prolog file needed a `discontiguous` directive, and reviewing compatibility between sections. This review identified a `red_flag/1` versus `red_flag/2` mismatch, clashing message names, and spelling/typing errors.
+- Assisting with testing the knowledge base in SWI-Prolog by explaining queries such as `red_flag(msg1, Reason)`, retrieving multiple solutions using the semicolon, and reviewing positive scam cases, negative/clean messages, and merged knowledge-base checks.
+- Helping interpret SWI-Prolog output and warnings, including warnings about redefined static procedures, and troubleshooting rules such as `likely_scam/1` and `explain_scam/2` after code was run and tested.
